@@ -33,6 +33,12 @@ I am a detail-oriented Security Operations Center (SOC) Analyst skilled in monit
 * **Outcome:** Enforced default-deny **`iptables`** firewall rules (`INPUT DROP`), configured **GnuPG (RSA-3072 / AES-256)** encryption, drafted a corporate **BYOD** security policy, and deployed **Google Authenticator TOTP MFA** on Ubuntu Server.
 * 🔗 **[View Lab Report & Presentation Slides →](https://github.com/kcuffy/network-hardening-and-vuln-assessment)**
 
+* ### 2. [Infrastructure Security, IDS Monitoring & Host Forensics Lab](https://github.com/kcuffy/infrastructure-security-ids-and-forensics)
+* **Scenario:** Evaluated vulnerabilities, network traffic, IDS alerts, host processes, and routing across a multi-VM test environment to strengthen infrastructure security and CIA triad resilience[cite: 4].
+* **Actions Taken:** Identified `MS08-067` (`CVE-2008-4250`) via **Nmap**, inspected HTTP/TLS traffic in **Wireshark**, tested **Snort** IDS alerts (`192.168.177.100` → `192.168.177.7:445`), examined endpoint processes in **Process Hacker**, and configured static routing (`192.168.177.0/24` via `172.16.0.10`)[cite: 4].
+* **Outcome:** Connected hands-on vulnerability triage, packet/IDS monitoring, and host forensics with incident response phases, risk prioritization, and security policy governance[cite: 4].
+* 🔗 **[View Lab Report & Presentation Slides →](https://github.com/kcuffy/infrastructure-security-ids-and-forensics)**
+
 ---
 
 ### 🎓 Certifications & Training
