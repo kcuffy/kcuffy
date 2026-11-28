@@ -3,8 +3,8 @@
 # 🛡️ Kashawn Cuffy | SOC Analyst & Blue Team Defender
 
 🔍 **Focus:** Threat Detection • Incident Response • SIEM Engineering • Malware Analysis  
-📍 **Location:** [Your City, State / Open to Remote]  
-📫 **Connect:** [LinkedIn](https://linkedin.com/in/your-profile) | [Wix Portfolio](https://your-wix-site.wixsite.com/portfolio) | [Email](mailto:your.email@example.com)
+📍 **Location:** [Gastonia, North Carolina / Open to Remote]  
+📫 **Connect:** [LinkedIn](https://linkedin.com/in/kashawncuffy) | [Wix Portfolio](https://your-wix-site.wixsite.com/portfolio) | [Email](mailto:kcuffy1@outlook.com)
 
 ---
 
