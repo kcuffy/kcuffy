@@ -3,13 +3,13 @@
 # 🛡️ Kashawn Cuffy | SOC Analyst & Blue Team Defender
 
 🔍 **Focus:** Threat Detection • Incident Response • SIEM Engineering • Malware Analysis  
-📍 **Location:** [Gastonia, North Carolina / Open to Remote]  
-📫 **Connect:** [LinkedIn](https://linkedin.com/in/kashawncuffy) | [Wix Portfolio](https://your-wix-site.wixsite.com/portfolio) | [Email](mailto:kcuffy1@outlook.com)
+📍 **Location:** Gastonia, North Carolina / Open to Remote  
+📫 **Connect:** [LinkedIn](https://linkedin.com/in/kashawncuffy) | [Email](mailto:kcuffy1@outlook.com)
 
 ---
 
 ### 👨‍💻 About Me
-Detail-oriented Security Operations Center (SOC) Analyst skilled in monitoring, triaging, and investigating security alerts across enterprise environments. Passionate about reducing alert fatigue through custom detection rules, automating incident response playbooks, and mapping adversary behaviors to the **MITRE ATT&CK** framework.
+I am an detail-oriented Security Operations Center (SOC) Analyst skilled in monitoring, triaging, and investigating security alerts across enterprise environments. Passionate about reducing alert fatigue through custom detection rules, automating incident response playbooks, and mapping adversary behaviors to the **MITRE ATT&CK** framework.
 
 ---
 
