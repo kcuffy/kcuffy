@@ -42,7 +42,7 @@ I am a detail-oriented Security Operations Center (SOC) Analyst skilled in monit
 ---
 
 ### 🎓 Certifications & Training
-* **[Certification Name]** – *e.g., CompTIA Security+ / CySA+ / Blue Team Level 1 (BTL1)*
+* **CompTIA Security+** – *Expected Completion March, 2027*
 * **[Active Platforms]** – *TryHackMe (SOC Level 1 Path) | LetsDefend | Hack The Box (Sherlocks)*
 
 ---
