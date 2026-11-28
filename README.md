@@ -1,4 +1,4 @@
-## Hello 👋
+
 
 # 🛡️ Kashawn Cuffy | SOC Analyst & Blue Team Defender
 
@@ -9,7 +9,7 @@
 ---
 
 ### 👨‍💻 About Me
-I am an detail-oriented Security Operations Center (SOC) Analyst skilled in monitoring, triaging, and investigating security alerts across enterprise environments. Passionate about reducing alert fatigue through custom detection rules, automating incident response playbooks, and mapping adversary behaviors to the **MITRE ATT&CK** framework.
+I am a detail-oriented Security Operations Center (SOC) Analyst skilled in monitoring, triaging, and investigating security alerts across enterprise environments. Passionate about reducing alert fatigue through custom detection rules, automating incident response playbooks, and mapping adversary behaviors to the **MITRE ATT&CK** framework.
 
 ---
 
@@ -27,22 +27,11 @@ I am an detail-oriented Security Operations Center (SOC) Analyst skilled in moni
 
 ### 🚨 Featured SOC Labs & Detection Projects
 
-#### 1. [Project Name: e.g., Ransomware Attack Investigation & Splunk Detection]
-* **Scenario:** Simulated a phishing-to-ransomware attack chain in an Active Directory home lab.
-* **Actions Taken:** Analyzed Sysmon and Windows Event Logs (4624, 4688, 7045) to trace lateral movement and credential dumping via LSASS.
-* **Outcome:** Authored custom **SPL detection queries** and a **Sigma rule** to alert on suspicious PowerShell execution.
-* 🔗 **[View Full Investigation Report & Queries →](./link-to-repo)**
-
-#### 2. [Project Name: e.g., Phishing Triage & Malware Sandbox Analysis]
-* **Scenario:** Investigated a suspicious invoice attachment flagged by an email gateway.
-* **Actions Taken:** Extracted email headers (SPF/DKIM/DMARC), analyzed malicious macro behavior in a flare-VM sandbox, and extracted C2 IOCs.
-* **Outcome:** Documented a complete **Incident Response Playbook** and blocked malicious hashes/domains across simulated firewall rules.
-* 🔗 **[View IOCs & Triage Write-up →](./link-to-repo)**
-
-#### 3. [Project Name: e.g., Cloud Brute-Force Detection in Microsoft Sentinel]
-* **Scenario:** Monitored Azure AD sign-in logs for distributed password-spraying attacks.
-* **Actions Taken:** Built **KQL analytics rules** to detect impossible travel and high-frequency failed logins, paired with an automated Logic App playbook for alert enrichment.
-* 🔗 **[View KQL Queries & Architecture →](./link-to-repo)**
+### 1. [Network Security Hardening & Vulnerability Assessment Lab](https://github.com/kcuffy/network-hardening-and-vuln-assessment)
+* **Scenario:** Assessed and hardened a simulated enterprise Linux network (`192.168.105.0/24`) against unauthorized network access, service vulnerabilities, and cleartext credential exposure.
+* **Actions Taken:** Enumerated 23 open services with **Nmap** and **Netcat**, captured plaintext Telnet authentication traffic in **Wireshark**, and triaged **6 Critical / 3 High** vulnerabilities using **Nessus Essentials**.
+* **Outcome:** Enforced default-deny **`iptables`** firewall rules (`INPUT DROP`), configured **GnuPG (RSA-3072 / AES-256)** encryption, drafted a corporate **BYOD** security policy, and deployed **Google Authenticator TOTP MFA** on Ubuntu Server.
+* 🔗 **[View Lab Report & Presentation Slides →](https://github.com/kcuffy/network-hardening-and-vuln-assessment)**
 
 ---
 
