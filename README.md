@@ -39,6 +39,12 @@ I am a detail-oriented Security Operations Center (SOC) Analyst skilled in monit
 * **Outcome:** Connected hands-on vulnerability triage, packet/IDS monitoring, and host forensics with incident response phases, risk prioritization, and security policy governance[cite: 4].
 * 🔗 **[View Lab Report & Presentation Slides →](https://github.com/kcuffy/infrastructure-security-ids-and-forensics)**
 
+* ### 3. [Adversary Simulation, Vulnerability Scanning & Post-Exploitation Lab](https://github.com/kcuffy/adversary-simulation-and-vulnerability-validation)
+* **Scenario:** Simulated end-to-end reconnaissance, vulnerability triage, exploitation, and post-exploitation across a segmented multi-VM lab (`192.168.57.0/24`) to map attacker TTPs to blue-team detections.
+* **Actions Taken:** Enumerated network hosts with **Nmap**, triaged **CVSS 10.0 / 8.1** SMB vulnerabilities in **Greenbone Security Manager**, exploited Samba (`usermap_script`) for a root shell via **Metasploit**, transferred files over **Netcat**, and evaluated Windows **UAC bypass** modules.
+* **Outcome:** Documented full attack-chain telemetry and mapped each phase to **MITRE ATT&CK** (`T1046`, `T1190`, `T1105`, `T1548.002`) with actionable hardening and egress-filtering recommendations.
+* 🔗 **[View Full Attack Chain & Lab Evidence →](https://github.com/kcuffy/adversary-simulation-and-vulnerability-validation)**
+
 ---
 
 ### 🎓 Certifications & Training
