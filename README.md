@@ -49,7 +49,7 @@ I am a detail-oriented Security Operations Center (SOC) Analyst skilled in monit
 
 ## 🎓 Education
 
-- **Bachelor of Science in Computer Information Systems (Honors)** | *Graduated: March 2026*
+- **Masters of Information Systems Management With Concentration in Project Management (Honors)** | *Graduated: December 2026*
   - **DeVry University** — Chicago, IL
   - *Key Projects:* Designed an enterprise network topology incorporating segmented VLANs, redundant firewalls, OSPF routing, and centralized syslog logging.
 
